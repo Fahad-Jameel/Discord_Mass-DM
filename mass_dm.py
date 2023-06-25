@@ -1,6 +1,8 @@
 import discord
 import os
 
+import utils.transport
+import utils.session
 # Get the token and usernames from the files
 token_file = os.path.join(os.getcwd(), "token.txt")
 usernames_file = os.path.join(os.getcwd(), "usernames.txt")
